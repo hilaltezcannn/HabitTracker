@@ -9,9 +9,11 @@ import SwiftUI
 
 @main
 struct HabitTrackerApp: App {
+    @State private var habitVM = HabitViewModel()
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            HabitListView()
+                .environment(habitVM)
         }
     }
 }
