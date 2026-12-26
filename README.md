@@ -23,6 +23,7 @@ I built a habit tracker app. You can add a habit, mark it as done, delete it and
 - **Codable** and **UserDefaults** for saving data
 - **Computed properties** for today's status and the streak
 - `.sheet`, `.alert` and `.toolbar` for navigation and user feedback
+- **Swift Testing** for unit tests of the streak calculation
 
 ## Getting Started
 

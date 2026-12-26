@@ -7,8 +7,7 @@ struct HabitListView: View {
     var body: some View {
         NavigationStack {
             List {
-          
-                ForEach(habitVM.habits) { habit in
+          ForEach(habitVM.habits) { habit in
                     HStack {
                         Text(habit.emoji)
                         Text(habit.name)
